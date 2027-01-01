@@ -1,0 +1,6 @@
+# dsh-session-purge bundle patch: mount the "Purge archived sessions"
+# plugin into the DSH config tree. Same mechanism as dsh-pet /
+# dsh-connect-workbuddy: applied automatically by the bundle stack.
+- insert:
+    - id: dsh-session-purge
+      name: dsh-session-purge

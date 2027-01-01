@@ -1,0 +1,43 @@
+{
+  "name": "dsh-session-purge",
+  "displayName": "归档会话清理",
+  "version": "1.0.0",
+  "description": "在 DSH 设置页提供「归档会话清理」：彻底删除已归档会话（会话日志 + 投影缓存），并在资源管理器中打开会话记录目录。只有已归档的会话可被删除，未归档会话一律拒绝。",
+  "author": "jidanbings",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "homepage": "https://github.com/jidanbings/dsh-session-purge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jidanbings/dsh-session-purge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jidanbings/dsh-session-purge/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "purge",
+    "archive"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
